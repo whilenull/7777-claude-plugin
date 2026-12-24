@@ -2,6 +2,8 @@
 
 This plugin lets Claude open your private AWS databases (RDS, Aurora and ElastiCache) with [7777](https://port7777.com), query them, and close them when it is done.
 
+**This plugin needs version 2 of 7777, which is not released yet.** It does not work with version 1.
+
 ## What you need
 
 - A Mac with the 7777 app, version 2, in the Applications folder. 7777 is a paid app with a free trial.

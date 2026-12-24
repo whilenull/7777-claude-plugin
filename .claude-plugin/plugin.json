@@ -1,0 +1,15 @@
+{
+  "name": "7777",
+  "displayName": "7777",
+  "version": "1.0.0",
+  "description": "Let Claude open your private AWS databases (RDS, Aurora, ElastiCache) with the 7777 app, query them, and close them.",
+  "author": {
+    "name": "7777",
+    "url": "https://port7777.com"
+  },
+  "homepage": "https://port7777.com",
+  "repository": "https://github.com/whilenull/7777-claude-plugin",
+  "license": "MIT",
+  "keywords": ["aws", "rds", "aurora", "elasticache", "database", "postgresql", "mysql", "redis"],
+  "supportUrl": "https://github.com/whilenull/7777-support/issues"
+}

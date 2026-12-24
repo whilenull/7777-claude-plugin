@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "7777": {
+      "command": "/Applications/7777.app/Contents/MacOS/7777",
+      "args": ["mcp"]
+    }
+  }
+}
